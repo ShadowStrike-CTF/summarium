@@ -5,3 +5,7 @@ dist/
 build/
 .eggs/
 *.egg
+
+# Local-only files. Never commit.
+CLAUDE.local.md
+TEMPLATE_GUIDE.md
