@@ -2,7 +2,7 @@
 # Aut Viam Inveniam Aut Faciam
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -29,3 +29,6 @@ classifiers = [
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/summarium"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["TEMPLATE_GUIDE.md", "CLAUDE.md", "CLAUDE.local.md"]
